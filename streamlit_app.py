@@ -3,30 +3,26 @@ import pandas as pd
 import numpy as np
 
 # 1. Set the title of the web app
-st.title("My Simple Streamlit App 🎈")
+st.title("For Pathu🎈")
 
 # 2. Add some simple text
-st.write("This is a basic web application built with Streamlit.")
+st.write("Pathu and NEET.")
 
-# 3. Create an interactive text input
-name = st.text_input("What is your name?", "Guest")
-st.success(f"Hello, {name}! Welcome to the app.")
+# 3. Personalized Greeting
+st.header("Hallo Pathu! 👋")
 
-# 4. Create an interactive slider
-st.subheader("Interactive Data Generation")
-st.write("Use the slider below to change the amount of data in the chart.")
+# 4. Motivation Corner for NEET PG
+st.info("""
+**Take a deep breath.** 🩺
 
-number_of_points = st.slider("Select number of data points:", min_value=10, max_value=100, value=50)
+NEET PG preparation is incredibly intense, and feeling tense is completely normal. But remember how far you've already come to get your MBBS. Trust your preparation and keep pushing forward. 
 
-# 5. Generate and display a chart based on the slider input
-# We'll generate some random data using numpy and pandas
-chart_data = pd.DataFrame(
-    np.random.randn(number_of_points, 3),
-    columns=['Metric A', 'Metric B', 'Metric C']
-)
+Here are a few reminders for the tough days:
+*   **"The expert in anything was once a beginner."** Every single MCQ you practice and every revision you complete adds up.
+*   **"Strive for progress, not perfection."** You don't need to know everything perfectly today; you just need to be a little better than yesterday.
+*   **"Your future patients are waiting for you."** The stethoscope, the scrubs, and the dream branch are waiting on the other side of this exam.
 
-st.line_chart(chart_data)
+Remember to take breaks, hydrate, and be kind to yourself!
+""")
 
-# 6. Add a fun balloon effect when a button is clicked
-if st.button("Click for a surprise!"):
-    st.balloons()
+# 5.
